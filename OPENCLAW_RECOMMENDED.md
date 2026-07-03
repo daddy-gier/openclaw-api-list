@@ -1,6 +1,6 @@
 # OpenClaw Curated API List
 
-**92 APIs** hand-picked for OpenClaw operators. Every entry is something people in our community actually use or ask for. Focused on the use cases that matter most: outreach, social media scraping, SEO, marketing, and building knowledge bases.
+**93 APIs** hand-picked for OpenClaw operators. Every entry is something people in our community actually use or ask for. Focused on the use cases that matter most: outreach, social media scraping, SEO, marketing, and building knowledge bases.
 
 If you need something not listed here, browse the [full catalog](./README.md#-table-of-contents) (10,000+ APIs).
 
@@ -66,6 +66,7 @@ Scrape profiles, monitor mentions, track trends, repurpose content. Your agent b
 | [Instagram Scraper (Pay Per Result)](https://apify.com/apidojo/instagram-scraper?fpr=claw) | Skill | Scrapes profiles, posts, hashtags, and locations at $0.50/1k posts. Your agent monitors a competitor's Instagram, tracks their posting frequency, and reports engagement trends weekly. | Create skill folder, set Apify API token in `openclaw.json` |
 | [Tweet Scraper V2 (X/Twitter)](https://apify.com/apidojo/tweet-scraper?fpr=claw) | Skill | Scrapes tweets by search, URL, list, or profile at $0.40/1k tweets. Your agent tracks brand mentions on X daily and flags anything with high engagement or negative sentiment. | Create skill folder, set Apify API token in `openclaw.json` |
 | [X/Twitter Scraper (Auto-Detect)](https://apify.com/mikolabs/x-scraper?fpr=claw) | Skill | Auto-detects what to collect — tweets, profiles, users, lists, or media — and delivers clean structured data. Drop a profile URL and it figures out what you want. | Create skill folder, set Apify API token in `openclaw.json` |
+| [Xquik](https://docs.xquik.com) | API + MCP | X automation platform for OpenClaw operators who need reviewed X/Twitter context, monitoring, drafts, publishing workflows, analytics, and webhooks from one integration surface. Use it when the assistant should collect X evidence or prepare account actions for approval before posting. | Use the REST API or MCP server from [Xquik docs](https://docs.xquik.com); set the Xquik API key in OpenClaw config or an environment variable |
 | [TikTok Scraper (Pay Per Result)](https://apify.com/apidojo/tiktok-scraper?fpr=claw) | Skill | Extracts profiles, videos, hashtags, and comments at 600 posts/sec. Your agent finds trending content in your niche so you know what to create next. | Create skill folder, set Apify API token in `openclaw.json` |
 | [TikTok Comments Scraper](https://apify.com/apidojo/tiktok-comments-scraper?fpr=claw) | Skill | Extracts TikTok comments at 100-200/sec with text, likes, replies, and user data. Mine comment sections for pain points, questions, and content ideas your competitors are missing. | Create skill folder, set Apify API token in `openclaw.json` |
 | [MCP Reddit](https://apify.com/barudob/mcp-reddit?fpr=claw) | MCP | Search Reddit posts, read threads, and analyze sentiment by subreddit. Your agent monitors r/automation daily and flags posts where people are asking for exactly what you sell. | Add MCP URL to config, set Reddit API credentials |
