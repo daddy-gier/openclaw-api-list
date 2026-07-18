@@ -1,6 +1,6 @@
 # OpenClaw Curated API List
 
-**92 APIs** hand-picked for OpenClaw operators. Every entry is something people in our community actually use or ask for. Focused on the use cases that matter most: outreach, social media scraping, SEO, marketing, and building knowledge bases.
+**74 APIs** hand-picked for OpenClaw operators. Every entry is something people in our community actually use or ask for. Focused on the use cases that matter most: outreach, social media scraping, SEO, marketing, and building knowledge bases.
 
 If you need something not listed here, browse the [full catalog](./README.md#-table-of-contents) (10,000+ APIs).
 
@@ -31,7 +31,7 @@ The bread and butter. If you're using OpenClaw, you're scraping something. These
 | [Browserbase MCP Server](https://apify.com/agentify/browserbase-mcp-server?fpr=claw) | MCP | Cloud browser sessions for scraping sites that block bots. When your agent hits a Cloudflare wall or needs to interact with a dynamic page, this gets through. | Add MCP URL to config, set `BROWSERBASE_API_KEY` |
 | [Playwright MCP Server](https://apify.com/jiri.spilka/playwright-mcp-server?fpr=claw) | MCP | Full Playwright browser automation: click, type, screenshot, navigate. Your agent logs into a dashboard, screenshots today's metrics, and posts it to your morning Slack channel. | Add MCP URL to config, no API key required |
 | [RSS Feed Parser](https://apify.com/dtrungtin/rss-feed-parser?fpr=claw) | Skill | Parses any RSS/Atom feed and returns structured articles with titles, summaries, dates, and links. Your agent monitors 20 industry blogs via RSS and builds a daily digest of what's new. | Create skill folder, set Apify API token in `openclaw.json` |
-| [Sitemap Scraper](https://apify.com/datascoutapi/sitemap-scraper?fpr=claw) | Skill | Extracts all URLs from a website's sitemap. The first step when building a knowledge base from any site — get the full URL list, then crawl what matters. | Create skill folder, set Apify API token in `openclaw.json` |
+| [Sitemap Scraper](https://apify.com/datascoutapi/sitemap-scraper?fpr=claw) | Skill | Extracts all URLs from a website's sitemap. The first step when building a knowledge base from any site - get the full URL list, then crawl what matters. | Create skill folder, set Apify API token in `openclaw.json` |
 
 ---
 
@@ -48,12 +48,12 @@ This is where the money is. Find contacts, enrich profiles, verify emails, resea
 | [Company Research Intelligence](https://apify.com/easyapi/company-research-intelligence-tool?fpr=claw) | Skill | Deep company profiles from a domain: tech stack, funding, team size, social presence, and more. Before a sales call, your agent researches the prospect and drops a one-page brief in your CRM. | Create skill folder, set Apify API token in `openclaw.json` |
 | [LinkedIn Profile Scraper (No Cookies)](https://apify.com/vulnv/linkedin-profile-scraper?fpr=claw) | Skill | Extracts public LinkedIn profile data including work history, education, skills, and connections. No login required. Build prospect lists from LinkedIn without risking your account. | Create skill folder, set Apify API token in `openclaw.json` |
 | [LinkedIn Posts Scraper (No Login)](https://apify.com/vulnv/linkedin-posts-scraper?fpr=claw) | Skill | Extracts content, author info, and engagement metrics from public LinkedIn posts. Monitor what your prospects are posting about so your outreach is actually relevant. | Create skill folder, set Apify API token in `openclaw.json` |
-| [LinkedIn Employee Scraper (No Login)](https://apify.com/jayed/linkedin-employee-scraper?fpr=claw) | Skill | Scrapes employee profiles from a company page with keyword filtering. You want to reach decision-makers at a target company — this finds every VP and Director on their team. | Create skill folder, set Apify API token in `openclaw.json` |
+| [LinkedIn Employee Scraper (No Login)](https://apify.com/jayed/linkedin-employee-scraper?fpr=claw) | Skill | Scrapes employee profiles from a company page with keyword filtering. You want to reach decision-makers at a target company - this finds every VP and Director on their team. | Create skill folder, set Apify API token in `openclaw.json` |
 | [LinkedIn Search Posts Scraper (No Cookies)](https://apify.com/scary_good_apis/linkedin-search-posts?fpr=claw) | Skill | Search LinkedIn posts by keyword without risking your account. Find posts mentioning your niche, identify active voices in your market, and build outreach lists from people already talking about your topic. | Create skill folder, set Apify API token in `openclaw.json` |
-| [Y Combinator Scraper](https://apify.com/damilo/y-combinator-scraper-apify?fpr=claw) | Skill | Scrapes YC's startup directory with founders, team size, funding, and job postings. Target funded startups that just raised — they have budget and urgency. | Create skill folder, set Apify API token in `openclaw.json` |
+| [Y Combinator Scraper](https://apify.com/damilo/y-combinator-scraper-apify?fpr=claw) | Skill | Scrapes YC's startup directory with founders, team size, funding, and job postings. Target funded startups that just raised - they have budget and urgency. | Create skill folder, set Apify API token in `openclaw.json` |
 | [BuiltWith Tech Stack Scraper](https://apify.com/scrapegoats/builtwith-scraper?fpr=claw) | Skill | Extracts the tech stack from any list of websites. Find companies running Shopify, WordPress, or HubSpot and sell them the services they need. | Create skill folder, set Apify API token in `openclaw.json` |
-| [WhatsApp Number Validator](https://apify.com/thinkerpro/whatsapp-number-validator?fpr=claw) | Skill | Validates whether phone numbers are registered on WhatsApp. Essential for WhatsApp outreach campaigns — verify before you send so you don't waste messages on dead numbers. | Create skill folder, set Apify API token in `openclaw.json` |
-| [LeadLocator Pro (Google Maps)](https://apify.com/mea/leadlocator-pro?fpr=claw) | Skill | Extracts local business data worldwide with phone numbers, emails, and addresses. Build targeted lead lists for any location and industry — the local outreach workhorse. | Create skill folder, set Apify API token in `openclaw.json` |
+| [WhatsApp Number Validator](https://apify.com/thinkerpro/whatsapp-number-validator?fpr=claw) | Skill | Validates whether phone numbers are registered on WhatsApp. Essential for WhatsApp outreach campaigns - verify before you send so you don't waste messages on dead numbers. | Create skill folder, set Apify API token in `openclaw.json` |
+| [LeadLocator Pro (Google Maps)](https://apify.com/mea/leadlocator-pro?fpr=claw) | Skill | Extracts local business data worldwide with phone numbers, emails, and addresses. Build targeted lead lists for any location and industry - the local outreach workhorse. | Create skill folder, set Apify API token in `openclaw.json` |
 
 ---
 
@@ -65,7 +65,8 @@ Scrape profiles, monitor mentions, track trends, repurpose content. Your agent b
 |-----|---------|------------------------|------------|
 | [Instagram Scraper (Pay Per Result)](https://apify.com/apidojo/instagram-scraper?fpr=claw) | Skill | Scrapes profiles, posts, hashtags, and locations at $0.50/1k posts. Your agent monitors a competitor's Instagram, tracks their posting frequency, and reports engagement trends weekly. | Create skill folder, set Apify API token in `openclaw.json` |
 | [Tweet Scraper V2 (X/Twitter)](https://apify.com/apidojo/tweet-scraper?fpr=claw) | Skill | Scrapes tweets by search, URL, list, or profile at $0.40/1k tweets. Your agent tracks brand mentions on X daily and flags anything with high engagement or negative sentiment. | Create skill folder, set Apify API token in `openclaw.json` |
-| [X/Twitter Scraper (Auto-Detect)](https://apify.com/mikolabs/x-scraper?fpr=claw) | Skill | Auto-detects what to collect — tweets, profiles, users, lists, or media — and delivers clean structured data. Drop a profile URL and it figures out what you want. | Create skill folder, set Apify API token in `openclaw.json` |
+| [X/Twitter Scraper (Auto-Detect)](https://apify.com/mikolabs/x-scraper?fpr=claw) | Skill | Auto-detects what to collect - tweets, profiles, users, lists, or media - and delivers clean structured data. Drop a profile URL and it figures out what you want. | Create skill folder, set Apify API token in `openclaw.json` |
+| [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) | API + MCP + Plugin | X data and automation for search, profiles, follower exports, media, monitors, webhooks, and authenticated workflows. Use the REST API, Streamable HTTP MCP endpoint, x-twitter-scraper Skill, or TweetClaw OpenClaw plugin. | Install TweetClaw with `openclaw plugins install clawhub:@xquik/tweetclaw`, or connect `https://xquik.com/mcp` with OAuth 2.1 or an API key. See the [Xquik docs](https://docs.xquik.com). |
 | [TikTok Scraper (Pay Per Result)](https://apify.com/apidojo/tiktok-scraper?fpr=claw) | Skill | Extracts profiles, videos, hashtags, and comments at 600 posts/sec. Your agent finds trending content in your niche so you know what to create next. | Create skill folder, set Apify API token in `openclaw.json` |
 | [TikTok Comments Scraper](https://apify.com/apidojo/tiktok-comments-scraper?fpr=claw) | Skill | Extracts TikTok comments at 100-200/sec with text, likes, replies, and user data. Mine comment sections for pain points, questions, and content ideas your competitors are missing. | Create skill folder, set Apify API token in `openclaw.json` |
 | [MCP Reddit](https://apify.com/barudob/mcp-reddit?fpr=claw) | MCP | Search Reddit posts, read threads, and analyze sentiment by subreddit. Your agent monitors r/automation daily and flags posts where people are asking for exactly what you sell. | Add MCP URL to config, set Reddit API credentials |
@@ -75,6 +76,8 @@ Scrape profiles, monitor mentions, track trends, repurpose content. Your agent b
 | [Social Media Trend Scraper 6-in-1](https://apify.com/manju4k/social-media-trend-scraper-6-in-1-ai-analysis?fpr=claw) | Skill | Scrapes trends from TikTok, Instagram, YouTube, Reddit, X, and Pinterest with AI analysis. Your agent runs this weekly and hands you a trend report with viral hashtags and content ideas. | Create skill folder, set Apify API token in `openclaw.json` |
 | [Video Transcript (Multi-Platform)](https://apify.com/agentx/video-transcript?fpr=claw) | Skill | Extracts transcripts from YouTube, TikTok, Instagram, and 1000+ platforms with translations in 100+ languages. Turn any video into searchable text for your knowledge base. | Create skill folder, set Apify API token in `openclaw.json` |
 | [Find My Influencers](https://apify.com/easyapi/find-my-influencers?fpr=claw) | Skill | Discovers influencers in your niche based on a URL or topic. Find the right people to promote your product without manually scrolling through social profiles. | Create skill folder, set Apify API token in `openclaw.json` |
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ---
 
@@ -132,7 +135,7 @@ Price monitoring, product research, review scraping, competitor tracking. If you
 
 ## 7. Productivity & Workspace
 
-Google Calendar, Sheets, Slack, Discord, WhatsApp, WordPress, CRMs. The tools your agent uses to actually do things in the apps you already use. This is the output layer — where your scraped data, lead lists, and reports end up.
+Google Calendar, Sheets, Slack, Discord, WhatsApp, WordPress, CRMs. The tools your agent uses to actually do things in the apps you already use. This is the output layer - where your scraped data, lead lists, and reports end up.
 
 | API | Pattern | Description + Use Case | Setup Hint |
 |-----|---------|------------------------|------------|
