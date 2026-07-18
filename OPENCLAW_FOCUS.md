@@ -4,7 +4,7 @@ This repository curates APIs that are productive for use with [OpenClaw](https:/
 
 Maintained by [The Operator Vault](https://theoperatorvault.io), a community of 200+ operators building real automations with OpenClaw.
 
-**Start small.** Use the **[curated list (92 APIs)](./OPENCLAW_RECOMMENDED.md)** first. Add more from the full list only when you need something specific.
+**Start small.** Use the **[curated list (74 APIs)](./OPENCLAW_RECOMMENDED.md)** first. Add more from the full list only when you need something specific.
 
 ---
 
